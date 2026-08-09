@@ -42,7 +42,7 @@ Used to design and style the website.
 
 💡 It helped me understand how to create a website layout using HTML and CSS and how to organize a frontend project.
 
-🐙 GitHub: https://github.com/your-username
+🐙 GitHub: https://github.com/aenatomar/Ultra--Edit--Website.git
 
 ⭐ Support
 💖 If you like this project, please consider giving it a ⭐ Star on GitHub.
